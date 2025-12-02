@@ -1,0 +1,72 @@
+{
+  "name": "xavirgin-com",
+  "version": "AE.0.0",
+  "main": "index.html",
+  "scripts": {
+    "tw-install": "npm install -D tailwindcss",
+    "tw-init": "npx tailwindcss init",
+    "tw-build": "npx tailwindcss -i ./src/css/tailwind.css -o ./assets/css/main.css --watch",
+    "tw-minify": "npx tailwindcss -o ./assets/css/main.min.css --minify"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ranyeh24/xavirgin-com.git"
+  },
+  "keywords": [
+    "AI Automation",
+    "Business Process Automation",
+    "Workflow Optimization",
+    "Digital Transformation",
+    "Robotic Process Automation",
+    "AI Solutions",
+    "IT Services",
+    "Software Development",
+    "Cloud Automation",
+    "AI-powered Tools",
+    "Enterprise Automation",
+    "Intelligent Automation",
+    "Machine Learning Solutions",
+    "IT Consulting",
+    "Automation Consulting",
+    "Process Efficiency",
+    "AI Integration",
+    "Smart Automation",
+    "Tech Solutions",
+    "Business Intelligence",
+    "AI Chatbots",
+    "Data-driven Automation",
+    "Digital Workflow",
+    "IT Strategy",
+    "Productivity Optimization",
+    "Automation Software",
+    "AI-driven Services",
+    "Intelligent Systems",
+    "Tech Innovation",
+    "AI Consulting"
+  ],
+  "author": "xAV",
+  "license": "MIT",
+  "description": "xAVIRGIN.COM",
+  "devDependencies": {
+    "tailwindcss": "^3.4.10"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.2.1",
+    "express-slow-down": "^3.0.1",
+    "generative-ai": "^0.1.4",
+    "geoip-lite": "^1.4.10",
+    "helmet": "^8.1.0",
+    "ioredis": "^5.8.2",
+    "mongodb": "^7.0.0",
+    "mongoose": "^8.19.3",
+    "node-cron": "^4.2.1",
+    "nodemon": "^3.1.11",
+    "redis": "^5.9.0",
+    "rss-parser": "^3.13.0"
+  }
+}

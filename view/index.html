@@ -1,0 +1,1331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Xavirgin | Launch AI Websites & Smart Digital Tools for Small Businesses</title>
+    <meta name="description"
+        content="Build AI-powered websites from just ₹3,999 with SEO, chatbots & lead generation tools. Empower your small business in Kochi & India to grow faster and smarter.">
+    <meta name="keywords"
+        content="AI website India, small business website Kochi, AI chatbot integration, lead generation tools, digital growth tools for startups, affordable web design India">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Xavirgin Team">
+    <!-- Canonical -->
+    <link rel="canonical" href="https://xavirgin.com" />
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="./assets/favicon/apple-icon-180x180.png" />
+    <link rel="apple-touch-icon" sizes="152x152" href="./assets/favicon/apple-icon-152x152.png" />
+    <link rel="apple-touch-icon" sizes="144x144" href="./assets/favicon/apple-icon-144x144.png" />
+    <link rel="apple-touch-icon" sizes="120x120" href="./assets/favicon/apple-icon-120x120.png" />
+    <link rel="apple-touch-icon" sizes="114x114" href="./assets/favicon/apple-icon-114x114.png" />
+    <link rel="apple-touch-icon" sizes="76x76" href="./assets/favicon/apple-icon-76x76.png" />
+    <link rel="apple-touch-icon" sizes="72x72" href="./assets/favicon/apple-icon-72x72.png" />
+    <link rel="apple-touch-icon" sizes="60x60" href="./assets/favicon/apple-icon-60x60.png" />
+    <link rel="apple-touch-icon" sizes="57x57" href="./assets/favicon/apple-icon-57x57.png" />
+
+    <link rel="icon" type="image/png" sizes="192x192" href="./assets/favicon/android-icon-192x192.png" />
+    <link rel="icon" type="image/png" sizes="96x96" href="./assets/favicon/favicon-96x96.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="./assets/favicon/favicon-16x16.png" />
+    <link rel="shortcut icon" href="./assets/favicon/favicon.ico" />
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#00A676',
+                        accent: '#007BFF',
+                        neutral: '#F8F9FA',
+                        dark: '#2D3748',
+                        primaryDark: '#008C5E'
+                    },
+                    fontFamily: {
+                        sans: ['Roboto', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.9.0/dist/tf.min.js"></script>
+    <script
+        src="https://cdn.jsdelivr.net/npm/@tensorflow-models/universal-sentence-encoder@1.3.3/dist/universal-sentence-encoder.min.js"></script>
+
+    <link rel="stylesheet" href="/assets/css/main.css">
+
+
+</head>
+
+<body class="bg-neutral">
+    <!-- Navigation -->
+    <nav class="bg-gray-900 shadow-lg sticky-nav">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center">
+                    <a href="/index.html" class="flex-shrink-0">
+                        <img class="h-12 w-auto" src="/assets/img/logo.png" alt="Xavirgin Logo">
+                    </a>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-center space-x-8">
+                        <a href="/"
+                            class="text-white hover:text-primary px-3 py-2 rounded-md text-sm font-medium">Home</a>
+                        <a href="/#about"
+                            class="text-white hover:text-primary px-3 py-2 rounded-md text-sm font-medium">About</a>
+                        <a href="/#services"
+                            class="text-white hover:text-primary px-3 py-2 rounded-md text-sm font-medium">Services</a>
+                        <a href="/#pricing"
+                            class="text-white hover:text-primary px-3 py-2 rounded-md text-sm font-medium">Pricing</a>
+                        <a href="/#tech-stack"
+                            class="text-white hover:text-primary px-3 py-2 rounded-md text-sm font-medium">Tech
+                            Stack</a>
+                        <a href="/#faq"
+                            class="text-white hover:text-primary px-3 py-2 rounded-md text-sm font-medium">FAQ</a>
+                        <a href="/#internship"
+                            class="text-white hover:text-primary px-3 py-2 rounded-md text-sm font-medium">Perks</a>
+                        <a href="/#contact"
+                            class="text-white hover:text-primary px-3 py-2 rounded-md text-sm font-medium">Contact</a>
+                        <a href="/enterprenuers-course"
+                            class="btn-navbar ml-5 px-6 py-3 rounded-md bg-primary-color bg-opacity-20 text-base font-medium text-primary-color hover:bg-opacity-100 hover:text-white-600"
+                            role="button">Our Courses</a>
+                    </div>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button type="button"
+                        class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none"
+                        aria-controls="mobile-menu" aria-expanded="false">
+                        <i data-feather="menu" class="w-6 h-6"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="md:hidden hidden" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="/"
+                    class="text-white hover:text-primary block px-3 py-2 rounded-md text-base font-medium">Home</a>
+                <a href="/#about"
+                    class="text-white hover:text-primary block px-3 py-2 rounded-md text-base font-medium">About</a>
+                <a href="/#services"
+                    class="text-white hover:text-primary block px-3 py-2 rounded-md text-base font-medium">Services</a>
+                <a href="/#pricing"
+                    class="text-white hover:text-primary block px-3 py-2 rounded-md text-base font-medium">Pricing</a>
+                <a href="/#tech-stack"
+                    class="text-white hover:text-primary block px-3 py-2 rounded-md text-base font-medium">Tech
+                    Stack</a>
+                <a href="/#faq"
+                    class="text-white hover:text-primary block px-3 py-2 rounded-md text-base font-medium">FAQ</a>
+                <a href="/#internship"
+                    class="text-white hover:text-primary block px-3 py-2 rounded-md text-base font-medium">Perks</a>
+                <a href="/#contact"
+                    class="text-white hover:text-primary block px-3 py-2 rounded-md text-base font-medium">Contact</a>
+                <a href="/enterprenuers-course"
+                    class="btn-navbar ml-5 px-6 py-3 rounded-md bg-primary-color bg-opacity-20 text-base font-medium text-primary-color hover:bg-opacity-100 hover:text-primary"
+                    role="button">Our Courses</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Back to Top Button -->
+    <a href="#home" class="back-to-top" id="backToTop">
+        <i data-feather="arrow-up" class="w-6 h-6"></i>
+    </a>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section relative overflow-hidden text-white pt-32 pb-24">
+        <div id="vanta-bg"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="lg:grid lg:grid-cols-2 lg:gap-8 items-center">
+                <div class="animate-fade-in">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+                        Launch Your Online Business for Just ₹3,999 — AI-Ready, SEO-Smart & Built to Grow
+                    </h1>
+                    <h2 class="text-2xl mb-6">
+                        Modern Websites + AI Tools Designed for Small Businesses — Without the Big-Agency Price Tag
+                    </h2>
+                    <p class="text-xl mb-8">
+                        Every month without a website means missed leads and lost revenue.
+                        <strong>Xavirgin</strong> helps you get online fast with high-converting, AI-powered websites
+                        that attract customers and scale your growth — affordably.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#contact"
+                            class="bg-white text-primary px-8 py-3 rounded-md font-semibold hover:bg-gray-100 transition duration-300 shadow-md hover:shadow-lg">
+                            🚀 Claim Your Free ₹3,999 Site Audit Now
+                        </a>
+                        <a href="javascript:void(0)" onclick="openVideoModal()"
+                            class="border-2 border-white text-white px-8 py-3 rounded-md font-semibold hover:bg-white hover:text-primary transition duration-300 flex items-center">
+                            <i data-feather="play" class="mr-2"></i>
+                            Watch How It Works
+                        </a>
+
+                    </div>
+                    <!-- Video Modal -->
+                    <div id="video-modal"
+                        class="fixed inset-0 bg-black bg-opacity-70 flex items-center justify-center hidden z-1000">
+                        <div class="bg-white p-6 rounded-lg max-w-3xl w-full relative animate-fade-in">
+                            <button onclick="closeVideoModal()"
+                                class="absolute top-4 right-4 text-gray-500 hover:text-gray-700 text-2xl focus:outline-none"
+                                aria-label="Close video modal">&times;</button>
+                            <h3 class="text-xl font-bold mb-4 text-dark">How AI Chatbots Double Leads</h3>
+                            <video controls class="w-full rounded-lg" aria-label="AI Chatbot Case Study Video">
+                                <source src="/assets/img/intro.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                            <p class="mt-4 text-sm text-gray-600">Learn how AI chatbots can boost your business
+                                conversions.
+                            </p>
+                            <a href="/index.html#contact"
+                                class="mt-4 inline-block bg-primary text-white px-6 py-2 rounded-md font-medium hover:bg-primaryDark transition duration-300">Get
+                                Started</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="mt-12 lg:mt-0 animate-fade-in">
+                    <img src="http://static.photos/technology/640x360/1" alt="Website Dashboard with AI Chatbot"
+                        class="w-full h-auto rounded-lg shadow-xl">
+                </div>
+            </div>
+            <h3 class="text-2xl font-semibold text-center mb-8 text-white">
+                Real Results. Real Businesses. Real Growth.
+            </h3>
+
+            <div class="mt-16 flex flex-wrap justify-center gap-8 animate-fade-in">
+                <a href="https://bidmeet.xavirgin.cloud/">
+                    <div class="text-center hover:scale-105 transition-transform">
+                        <img src="/assets/img/brand/bidmeet.png" alt="Client Logo" class="h-12 mx-auto mb-2">
+                        <p class="text-sm">Mobile App</p>
+                    </div>
+                </a>
+                <a href="https://datavalley.in/">
+                    <div class="text-center hover:scale-105 transition-transform">
+                        <img src="/assets/img/datavalley.png" alt="Client Logo" class="h-12 mx-auto mb-2">
+                        <p class="text-sm">300+ leads generated</p>
+                    </div>
+                </a>
+                <a href="https://carollia.com/">
+                    <div class="text-center hover:scale-105 transition-transform">
+                        <img src="/assets/img/Carollia Lifestyle.webp" alt="Client Logo" class="h-12 mx-auto mb-2">
+                        <p class="text-sm">20% outreach boost</p>
+                    </div>
+
+                </a>
+
+                <a href="https://gandhibhavan.org/">
+                    <div class="text-center hover:scale-105 transition-transform">
+                        <img src="/assets/img/gandhibhavan.png" alt="Client Logo" class="h-12 mx-auto mb-2">
+                        <p class="text-sm">45% engagement growth</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="about-section py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12">Why Xavirgin Exists</h2>
+            <div class="lg:flex items-center gap-12">
+                <!-- Founder Image -->
+                <div class="lg:w-1/3 mb-8 lg:mb-0 flex justify-center">
+                    <img src="/assets/img/avatar/founder image.png" alt="Founder"
+                        class="rounded-full h-64 w-64 object-cover shadow-lg">
+                </div>
+                <!-- About Content -->
+                <div class="lg:w-2/3">
+                    <p class="text-lg mb-6">
+                        Founded in 2024, <strong>Xavirgin.com</strong> exists to empower small businesses in India to
+                        compete in the digital world. Big corporations have massive budgets – you shouldn’t be held
+                        back. We create AI-powered, SEO-smart websites and tools at startup-friendly prices, helping
+                        businesses grow faster without breaking the bank.
+                    </p>
+
+                    <div class="grid md:grid-cols-2 gap-6 mb-8">
+                        <!-- Client Success Stories -->
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <h3 class="font-bold text-primary mb-2">Datavalley.in</h3>
+                            <p>Built a modern Flutter website that streamlined client outreach and boosted engagement in
+                                record time.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <h3 class="font-bold text-primary mb-2">Gandhibhavan.org</h3>
+                            <p>Launched a website and AI chatbot using Flutter, React, and Node.js, increasing community
+                                engagement by 20%.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg shadow-md">
+                            <h3 class="font-bold text-primary mb-2">Carollia.com</h3>
+                            <p>Delivered a full Odoo 17-powered online store for a clothing brand, making sales seamless
+                                and fully manageable.</p>
+                        </div>
+                    </div>
+
+                    <p class="mb-6">
+                        We understand the challenges of tight budgets, tech overwhelm, and the pressure to grow. Our
+                        solutions start simple and affordable, scale with your business, and consistently deliver leads,
+                        traffic, and measurable results.
+                    </p>
+
+                    <a href="#testimonials"
+                        class="bg-primary text-white px-6 py-3 rounded-md font-medium hover:bg-primaryDark transition duration-300 inline-block">
+                        Learn Our Story
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12">
+                Affordable AI-Powered Services to Grow Your Business
+            </h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+
+                <!-- AI Integration -->
+                <div
+                    class="service-card bg-white p-6 rounded-lg shadow-md transition-transform duration-300 hover:scale-105">
+                    <div class="text-primary mb-4">
+                        <i data-feather="cpu" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">AI Integration</h3>
+                    <p class="mb-4">Predict trends, automate repetitive tasks, and save up to 30 hours per week with
+                        smart AI tools tailored to your business.</p>
+                    <a href="#pricing" class="text-primary font-medium">Get Started →</a>
+                    <span class="bg-yellow-100 text-yellow-800 text-xs font-medium ml-2 px-2.5 py-0.5 rounded">Limited
+                        Offer</span>
+                </div>
+
+                <!-- Website Development -->
+                <div
+                    class="service-card bg-white p-6 rounded-lg shadow-md transition-transform duration-300 hover:scale-105">
+                    <div class="text-primary mb-4">
+                        <i data-feather="globe" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Website Development</h3>
+                    <p class="mb-4">Modern static or dynamic websites with AI chatbots, SEO optimization, and
+                        lead-generating design to grow your business online.</p>
+                    <a href="#pricing" class="text-primary font-medium">Get Started →</a>
+                </div>
+
+                <!-- Automation -->
+                <div
+                    class="service-card bg-white p-6 rounded-lg shadow-md transition-transform duration-300 hover:scale-105">
+                    <div class="text-primary mb-4">
+                        <i data-feather="repeat" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Automation Solutions</h3>
+                    <p class="mb-4">Streamline workflows, reduce manual effort, and improve efficiency with customized
+                        automation tailored for your business.</p>
+                    <a href="#pricing" class="text-primary font-medium">Get Started →</a>
+                </div>
+
+                <!-- AI Chatbots -->
+                <div
+                    class="service-card bg-white p-6 rounded-lg shadow-md transition-transform duration-300 hover:scale-105">
+                    <div class="text-primary mb-4">
+                        <i data-feather="message-square" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">AI Chatbots</h3>
+                    <p class="mb-4">Engage visitors 24/7, capture leads, and provide instant support with intelligent
+                        chatbots integrated into your website or app.</p>
+                    <a href="#pricing" class="text-primary font-medium">Get Started →</a>
+                    <span
+                        class="bg-yellow-100 text-yellow-800 text-xs font-medium ml-2 px-2.5 py-0.5 rounded">Popular</span>
+                </div>
+
+                <!-- Mobile Apps -->
+                <div
+                    class="service-card bg-white p-6 rounded-lg shadow-md transition-transform duration-300 hover:scale-105">
+                    <div class="text-primary mb-4">
+                        <i data-feather="smartphone" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Mobile App Development</h3>
+                    <p class="mb-4">iOS and Android apps designed for seamless engagement, integrated with AI tools and
+                        automation to maximize customer retention.</p>
+                    <a href="#pricing" class="text-primary font-medium">Get Started →</a>
+                </div>
+
+                <!-- Custom Solutions -->
+                <div
+                    class="service-card bg-white p-6 rounded-lg shadow-md transition-transform duration-300 hover:scale-105">
+                    <div class="text-primary mb-4">
+                        <i data-feather="settings" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">Custom Digital Solutions</h3>
+                    <p class="mb-4">Tailored AI, automation, and web solutions designed to meet your unique business
+                        goals — scalable and cost-effective.</p>
+                    <a href="#pricing" class="text-primary font-medium">Get Started →</a>
+                    <span
+                        class="bg-yellow-100 text-yellow-800 text-xs font-medium ml-2 px-2.5 py-0.5 rounded">Popular</span>
+                </div>
+
+                <div
+                    class="service-card bg-white p-6 rounded-lg shadow-md transition-transform duration-300 hover:scale-105">
+                    <div class="text-primary mb-4">
+                        <i data-feather="trending-up" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">SEO & Growth Optimization</h3>
+                    <p class="mb-4">Boost your website’s visibility, attract more organic traffic, and convert visitors
+                        into leads with AI-powered SEO strategies tailored to your business.</p>
+                    <a href="#pricing" class="text-primary font-medium">Get Started →</a>
+                    <span
+                        class="bg-yellow-100 text-yellow-800 text-xs font-medium ml-2 px-2.5 py-0.5 rounded">Recommended</span>
+                </div>
+                <div
+                    class="service-card bg-white p-6 rounded-lg shadow-md transition-transform duration-300 hover:scale-105">
+                    <div class="text-primary mb-4">
+                        <i data-feather="shopping-cart" class="w-10 h-10"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-3">E-Commerce Solutions</h3>
+                    <p class="mb-4">Launch and scale online stores with integrated AI tools, automation, and chatbots —
+                        all optimized to maximize sales and customer retention.</p>
+                    <a href="#pricing" class="text-primary font-medium">Get Started →</a>
+                    <span class="bg-yellow-100 text-yellow-800 text-xs font-medium ml-2 px-2.5 py-0.5 rounded">Best
+                        Seller</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Tech Stack Section -->
+    <section id="tech-stack" class="tech-stack-section py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12">Our Proven Tech Stack</h2>
+            <p class="text-center text-lg mb-12">We use industry-leading tools to deliver fast, reliable, and scalable
+                digital solutions for your business.</p>
+            <div class="grid md:grid-cols-3 lg:grid-cols-5 gap-8">
+                <div class="text-center">
+                    <img src="/assets/img/tech/Python-logo.jpg" alt="Python" class="h-16 mx-auto mb-4">
+                    <h3 class="font-bold text-lg mb-2">Python</h3>
+                    <p class="text-sm">Powers our AI and backend systems for robust automation.</p>
+                </div>
+                <div class="text-center">
+                    <img src="/assets/img/tech/React-icon.png" alt="React" class="h-16 mx-auto mb-4">
+                    <h3 class="font-bold text-lg mb-2">React</h3>
+                    <p class="text-sm">Builds dynamic, responsive front-end interfaces.</p>
+                </div>
+                <div class="text-center">
+                    <img src="/assets/img/tech/Node.js_logo.svg" alt="Node.js" class="h-16 mx-auto mb-4">
+                    <h3 class="font-bold text-lg mb-2">Node.js</h3>
+                    <p class="text-sm">Ensures fast, scalable server-side performance.</p>
+                </div>
+                <div class="text-center">
+                    <img src="/assets/img/tech/Amazon_Web_Services_Logo.svg.png" alt="AWS" class="h-16 mx-auto mb-4">
+                    <h3 class="font-bold text-lg mb-2">AWS</h3>
+                    <p class="text-sm">Secure cloud hosting for your websites and apps.</p>
+                </div>
+                <div class="text-center">
+                    <img src="/assets/img/tech/tesnorflow.png" alt="TensorFlow" class="h-16 mx-auto mb-4">
+                    <h3 class="font-bold text-lg mb-2">TensorFlow</h3>
+                    <p class="text-sm">Drives our advanced AI and machine learning solutions.</p>
+                </div>
+                <div class="text-center">
+                    <img src="/assets/img/tech/mongodb.png" alt="MongoDB" class="h-16 mx-auto mb-4">
+                    <h3 class="font-bold text-lg mb-2">MongoDB</h3>
+                    <p class="text-sm">Flexible database for dynamic content management.</p>
+                </div>
+                <div class="text-center">
+                    <img src="/assets/img/tech/Docker-Logo-2013.png" alt="Docker" class="h-16 mx-auto mb-4">
+                    <h3 class="font-bold text-lg mb-2">Docker</h3>
+                    <p class="text-sm">Streamlines deployment for consistent performance.</p>
+                </div>
+                <div class="text-center">
+                    <img src="/assets/img/tech/Jenkins_logo.svg.png" alt="Jenkins" class="h-16 mx-auto mb-4">
+                    <h3 class="font-bold text-lg mb-2">Jenkins</h3>
+                    <p class="text-sm">Automates builds, testing, and deployments with seamless CI/CD integration.</p>
+                </div>
+
+                <div class="text-center">
+                    <img src="/assets/img/tech/flutter1.png" alt="Flutter" class="h-16 mx-auto mb-4">
+                    <h3 class="font-bold text-lg mb-2">Flutter</h3>
+                    <p class="text-sm">Creates cross-platform mobile apps with native feel.</p>
+                </div>
+                <div class="text-center">
+                    <img src="/assets/img/tech//postgress.webp" alt="PostgreSQL" class="h-16 mx-auto mb-4">
+                    <h3 class="font-bold text-lg mb-2">PostgreSQL</h3>
+                    <p class="text-sm">Reliable database for structured data.</p>
+                </div>
+            </div>
+            <div class="mt-12 text-center">
+                <a href="#contact"
+                    class="bg-primary text-white px-8 py-3 rounded-md font-medium hover:bg-primaryDark transition duration-300 inline-block">Explore
+                    Our Tech Solutions</a>
+            </div>
+        </div>
+    </section>
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12">
+                Transparent Plans – Get Online, Generate Leads & Recover Your Investment Fast
+            </h2>
+
+            <div class="grid md:grid-cols-3 gap-8">
+
+                <!-- Basic Plan -->
+                <!-- Basic Plan (Updated) -->
+                <div
+                    class="pricing-card bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition duration-300 most-choose-plan">
+                    <div class="most-choose-badge">Most Chosen</div>
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-xl font-bold">Basic Plan</h3>
+                        <span
+                            class="bg-green-100 text-green-800 text-xs font-medium px-2.5 py-0.5 rounded">Startups</span>
+                    </div>
+                    <p class="text-gray-600 mb-4">
+                        Perfect for startups or individuals. Launch online fast, capture leads, and start growing your
+                        business immediately.
+                    </p>
+                    <p class="text-2xl font-bold mb-6">₹3,999 <span class="text-sm font-normal">+ ₹8,999 AI
+                            Chatbot</span></p>
+
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center"><i data-feather="check"
+                                class="w-4 h-4 mr-2 text-green-500"></i>1-page static site</li>
+
+                        <li class="flex items-center"><i data-feather="check"
+                                class="w-4 h-4 mr-2 text-green-500"></i>SEO-ready structure for faster ranking</li>
+                        <li class="flex items-center"><i data-feather="check" class="w-4 h-4 mr-2 text-green-500"></i>AI
+                            Chatbot integration to capture leads</li>
+
+                        <li class="flex items-center"><i data-feather="check"
+                                class="w-4 h-4 mr-2 text-green-500"></i>VPS hosting (client’s choice)</li>
+                        <li class="flex items-center"><i data-feather="check"
+                                class="w-4 h-4 mr-2 text-green-500"></i>Google Analytics & basic performance tracking
+                        </li>
+
+                    </ul>
+
+                    <p class="text-sm text-gray-500 mb-4">Additional pages: ₹1,299 each</p>
+                    <a href="#contact"
+                        class="block w-full bg-green-500 hover:bg-green-600 text-white text-center py-3 rounded-md font-medium transition duration-300">
+                        Start Now →
+                    </a>
+                </div>
+
+
+                <!-- Medium Plan -->
+                <div
+                    class="pricing-card bg-white p-8 rounded-lg shadow-md popular-plan hover:shadow-xl transition duration-300">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-xl font-bold">Medium Plan</h3>
+                        <span
+                            class="bg-yellow-100 text-yellow-800 text-xs font-medium px-2.5 py-0.5 rounded">Growing</span>
+                    </div>
+                    <p class="text-gray-600 mb-4">For growing businesses. Control your content, automate processes &
+                        expand your reach.</p>
+                    <p class="text-2xl font-bold mb-6">₹1,00,000 <span class="text-sm font-normal">+ ₹8,999 AI
+                            Chatbot</span></p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center"><i data-feather="check"
+                                class="w-4 h-4 mr-2 text-green-500"></i>Multi-page dynamic site</li>
+                        <li class="flex items-center"><i data-feather="check"
+                                class="w-4 h-4 mr-2 text-green-500"></i>Admin panel for content & media</li>
+                        <li class="flex items-center"><i data-feather="check" class="w-4 h-4 mr-2 text-green-500"></i>AI
+                            chatbot integration</li>
+                        <li class="flex items-center"><i data-feather="check"
+                                class="w-4 h-4 mr-2 text-green-500"></i>Custom forms, galleries & CMS</li>
+                        <li class="flex items-center"><i data-feather="check"
+                                class="w-4 h-4 mr-2 text-green-500"></i>Automation & lead management tools</li>
+                        <li class="flex items-center"><i data-feather="check"
+                                class="w-4 h-4 mr-2 text-green-500"></i>VPS hosting included</li>
+                    </ul>
+                    <p class="text-sm text-gray-500 mb-4">AI API billed separately</p>
+                    <a href="#contact"
+                        class="block w-full bg-yellow-500 hover:bg-yellow-600 text-white text-center py-3 rounded-md font-medium transition duration-300">
+                        Book Demo →
+                    </a>
+                </div>
+
+                <!-- Premium Plan -->
+                <div class="pricing-card bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                    <div class="flex justify-between items-center mb-4">
+                        <h3 class="text-xl font-bold">Premium Plan</h3>
+                        <span
+                            class="bg-blue-100 text-blue-800 text-xs font-medium px-2.5 py-0.5 rounded">Enterprise</span>
+                    </div>
+                    <p class="text-gray-600 mb-4">For serious businesses. Scale with apps, AI, automation & advanced
+                        analytics.</p>
+                    <p class="text-2xl font-bold mb-6">Custom Quote <span class="text-sm font-normal">+ ₹8,999 AI
+                            Chatbot</span></p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center"><i data-feather="check"
+                                class="w-4 h-4 mr-2 text-green-500"></i>Everything in Medium Plan</li>
+                        <li class="flex items-center"><i data-feather="check"
+                                class="w-4 h-4 mr-2 text-green-500"></i>iOS/Android apps</li>
+                        <li class="flex items-center"><i data-feather="check"
+                                class="w-4 h-4 mr-2 text-green-500"></i>Advanced AI chatbot with custom training</li>
+                        <li class="flex items-center"><i data-feather="check"
+                                class="w-4 h-4 mr-2 text-green-500"></i>Full lead automation & analytics dashboard</li>
+                        <li class="flex items-center"><i data-feather="check"
+                                class="w-4 h-4 mr-2 text-green-500"></i>Priority support & VPS maintenance</li>
+                    </ul>
+                    <p class="text-sm text-gray-500 mb-4">VPS setup included</p>
+                    <a href="#contact"
+                        class="block w-full bg-blue-500 hover:bg-blue-600 text-white text-center py-3 rounded-md font-medium transition duration-300">
+                        Get Quote →
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- Section Footer -->
+            <div class="mt-12 text-center">
+                <p class="text-gray-600 mb-4">All plans include a free consultation. Average 2x lead increase; sites
+                    delivered in 5 days.</p>
+                <p class="text-gray-700 font-medium mb-6">Most clients recover their investment within 2 months through
+                    online leads and automation.</p>
+                <a href="#contact"
+                    class="inline-block bg-primary text-white px-8 py-3 rounded-md font-medium hover:bg-primaryDark transition duration-300">
+                    Compare Plans Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12">What Our Clients Say</h2>
+
+            <div class="grid md:grid-cols-3 gap-8">
+
+                <!-- Datavalley.in -->
+                <div class="testimonial-card bg-white p-6 rounded-lg shadow-md">
+                    <div class="flex mb-4">
+                        <img src="/assets/img/datavalley.png" alt="Datavalley.in" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Datavalley.in</h4>
+                            <div class="flex">
+                                <i data-feather="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-feather="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-feather="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-feather="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-feather="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="italic mb-4">"Xavirgin’s Basic Plan helped us double our leads in just one month, driving
+                        a 40% revenue increase."</p>
+                    <p class="text-sm text-primary font-medium">40% Revenue Growth</p>
+                </div>
+
+                <!-- Gandhibhavan.org -->
+                <div class="testimonial-card bg-white p-6 rounded-lg shadow-md">
+                    <div class="flex mb-4">
+                        <img src="/assets/img/gandhibhavan.png" alt="Gandhibhavan.org"
+                            class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Gandhibhavan.org</h4>
+                            <div class="flex">
+                                <i data-feather="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-feather="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-feather="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-feather="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-feather="star" class="w-4 h-4 text-yellow-500"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="italic mb-4">"Xavirgin’s AI chatbot+Website integration increased outreach by 20%,
+                        connecting us to more
+                        communities effectively."</p>
+                    <p class="text-sm text-primary font-medium">20% Outreach Boost</p>
+                </div>
+
+                <!-- Carollia.com -->
+                <div class="testimonial-card bg-white p-6 rounded-lg shadow-md">
+                    <div class="flex mb-4">
+                        <img src="/assets/img/brand/bidmeet.png" alt="bidmeet.xavirgin.cloud"
+                            class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">bidmeet.xavirgin.cloud</h4>
+                            <div class="flex">
+                                <i data-feather="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-feather="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-feather="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-feather="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                                <i data-feather="star" class="w-4 h-4 text-yellow-500 fill-yellow-500"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="italic mb-4">
+                        "Their Flutter-based mobile application for classified listings and bidding has been a game
+                        changer for our business."
+                    </p>
+                    <p class="text-sm text-primary font-medium">ROI achieved in just 6 weeks</p>
+                </div>
+
+            </div>
+
+            <!-- Trust & Credibility -->
+            <div class="mt-12 flex flex-wrap justify-center gap-6">
+                <div class="bg-white border border-gray-200 px-4 py-2 rounded-full flex items-center">
+                    <img src="/assets/img/ai.png" alt="AI Experts" class="h-6 mr-2">
+                    <span class="text-sm">AI-Certified Experts</span>
+                </div>
+                <div class="bg-white border border-gray-200 px-4 py-2 rounded-full flex items-center">
+                    <img src="/assets/img/tech/Amazon_Web_Services_Logo.svg.png" alt="AWS Partner" class="h-6 mr-2">
+                    <span class="text-sm">AWS</span>
+                </div>
+                <div class="bg-white border border-gray-200 px-4 py-2 rounded-full flex items-center">
+                    <img src="/assets/img/tech/google-cloud-icon-vector-PNG.webp" alt="Google Cloud" class="h-6 mr-2">
+                    <span class="text-sm">Google Cloud </span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="internship" class="faq-section py-20 text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Removed left image for cleaner, modern look -->
+            <div class="text-center mb-12">
+                <h2
+                    class="text-4xl md:text-5xl lg:text-6xl font-extrabold mb-6 tracking-tight text-primary-light drop-shadow-2xl">
+                    Join the Xavirgin Internship
+                </h2>
+                <p class="text-2xl md:text-3xl font-bold mb-4">Build Real Products · Earn Badges · Get Recommended</p>
+                <p class="text-xl text-primary mb-8 font-semibold">Free 3-Month Remote Internship – Open Worldwide</p>
+                <p class="text-lg text-gray-200 max-w-4xl mx-auto mb-10">
+                    Work on live client projects in AI, web/mobile dev, automation & digital solutions.<br>
+                    <strong class="text-primary">100% remote · Zero fees · Real portfolio · Experience letter +
+                        Exclusive Skill Badges + Top performers get personal recommendation from Director Savio
+                        Babu.</strong>
+                </p>
+            </div>
+
+            <!-- Country Flags -->
+            <div class="mb-12">
+                <p class="text-lg font-bold text-primary text-center mb-6">We Prioritize Talent From:</p>
+                <div class="grid grid-cols-4 md:grid-cols-6 lg:grid-cols-12 gap-6 justify-items-center items-end">
+                    <!-- All flags same -->
+                    <div class="flex flex-col items-center">
+                        <img src="https://flagcdn.com/h80/in.png" srcset="https://flagcdn.com/w160/in.png 2x" alt="IND"
+                            class="w-14 h-10 rounded shadow-xl">
+                        <span class="text-sm mt-2 font-bold">IND</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="https://flagcdn.com/h80/br.png" srcset="https://flagcdn.com/w160/br.png 2x" alt="BRA"
+                            class="w-14 h-10 rounded shadow-xl">
+                        <span class="text-sm mt-2 font-bold">BRA</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="https://flagcdn.com/h80/ng.png" srcset="https://flagcdn.com/w160/ng.png 2x" alt="NGA"
+                            class="w-14 h-10 rounded shadow-xl">
+                        <span class="text-sm mt-2 font-bold">NGA</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="https://flagcdn.com/h80/za.png" srcset="https://flagcdn.com/w160/za.png 2x" alt="ZAF"
+                            class="w-14 h-10 rounded shadow-xl">
+                        <span class="text-sm mt-2 font-bold">ZAF</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="https://flagcdn.com/h80/ke.png" srcset="https://flagcdn.com/w160/ke.png 2x" alt="KEN"
+                            class="w-14 h-10 rounded shadow-xl">
+                        <span class="text-sm mt-2 font-bold">KEN</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="https://flagcdn.com/h80/id.png" srcset="https://flagcdn.com/w160/id.png 2x" alt="IDN"
+                            class="w-14 h-10 rounded shadow-xl">
+                        <span class="text-sm mt-2 font-bold">IDN</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="https://flagcdn.com/h80/ph.png" srcset="https://flagcdn.com/w160/ph.png 2x" alt="PHL"
+                            class="w-14 h-10 rounded shadow-xl">
+                        <span class="text-sm mt-2 font-bold">PHL</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="https://flagcdn.com/h80/vn.png" srcset="https://flagcdn.com/w160/vn.png 2x" alt="VNM"
+                            class="w-14 h-10 rounded shadow-xl">
+                        <span class="text-sm mt-2 font-bold">VNM</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="https://flagcdn.com/h80/ae.png" srcset="https://flagcdn.com/w160/ae.png 2x" alt="ARE"
+                            class="w-14 h-10 rounded shadow-xl">
+                        <span class="text-sm mt-2 font-bold">ARE</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="https://flagcdn.com/h80/sa.png" srcset="https://flagcdn.com/w160/sa.png 2x" alt="SAU"
+                            class="w-14 h-10 rounded shadow-xl">
+                        <span class="text-sm mt-2 font-bold">SAU</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="https://flagcdn.com/h80/eg.png" srcset="https://flagcdn.com/w160/eg.png 2x" alt="EGY"
+                            class="w-14 h-10 rounded shadow-xl">
+                        <span class="text-sm mt-2 font-bold">EGY</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="https://flagcdn.com/h80/ma.png" srcset="https://flagcdn.com/w160/ma.png 2x" alt="MAR"
+                            class="w-14 h-10 rounded shadow-xl">
+                        <span class="text-sm mt-2 font-bold">MAR</span>
+                    </div>
+                </div>
+                <p class="text-center text-sm text-gray-400 mt-6">+ talented individuals from any country welcome!</p>
+            </div>
+
+            <!-- Badges Showcase - Made more prominent -->
+            <div class="max-w-4xl mx-auto mb-12">
+                <div
+                    class="p-8 rounded-2xl bg-gradient-to-r from-primary/10 to-primary/20 border-2 border-primary/30 shadow-2xl">
+                    <h3 class="text-2xl font-bold mb-6 text-primary text-center">Earn Exclusive Skill Badges</h3>
+                    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+                        <div
+                            class="bg-white/10 backdrop-blur px-6 py-4 rounded-xl border border-primary/50 text-center">
+                            <p class="text-primary font-bold">Bug Fix Trooper</p>
+                        </div>
+                        <div
+                            class="bg-white/10 backdrop-blur px-6 py-4 rounded-xl border border-primary/50 text-center">
+                            <p class="text-primary font-bold">Last Minute Saver</p>
+                        </div>
+                        <div
+                            class="bg-white/10 backdrop-blur px-6 py-4 rounded-xl border border-primary/50 text-center">
+                            <p class="text-primary font-bold">Mentor</p>
+                        </div>
+                        <div
+                            class="bg-white/10 backdrop-blur px-6 py-4 rounded-xl border border-primary/50 text-center">
+                            <p class="text-primary font-bold">Code Ninja</p>
+                        </div>
+                        <div
+                            class="bg-white/10 backdrop-blur px-6 py-4 rounded-xl border border-primary/50 text-center">
+                            <p class="text-primary font-bold">Clutch Player</p>
+                        </div>
+                        <div
+                            class="bg-white/10 backdrop-blur px-6 py-4 rounded-xl border border-primary/50 text-center">
+                            <p class="text-primary font-bold">Design Wizard</p>
+                        </div>
+                    </div>
+                    <p class="text-center text-gray-300 mt-6">We identify your unique strengths and award badges that
+                        make your profile stand out to recruiters.</p>
+                </div>
+            </div>
+
+            <!-- Who Can Apply -->
+            <div class="max-w-3xl mx-auto mb-12 p-8 rounded-2xl bg-dark-2 border border-gray-800 shadow-2xl">
+                <h3 class="text-2xl font-bold mb-6 text-primary text-center">Who Can Apply?</h3>
+                <ul class="space-y-6 text-lg">
+                    <li class="flex items-start">
+                        <i data-feather="check-circle" class="w-8 h-8 text-primary mr-4"></i>
+                        <span>Students, freshers, self-taught devs, career switchers – any country, any
+                            background</span>
+                    </li>
+                    <li class="flex items-start">
+                        <i data-feather="award" class="w-8 h-8 text-primary mr-4"></i>
+                        <span><strong>Top performers get personal recommendation letters from Director Savio
+                                Babu</strong></span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- CTA Button centered -->
+            <div class="text-center">
+                <a href="/internship.html"
+                    class="inline-flex items-center bg-primary hover:bg-primaryDark transition duration-300 text-white px-12 py-5 rounded-2xl font-bold text-xl shadow-2xl hover:shadow-primary/50">
+                    <i data-feather="zap" class="w-6 h-6 mr-3"></i>
+                    Apply Now – Limited Seats!
+                </a>
+            </div>
+        </div>
+    </section>
+    <!-- Our Course Section -->
+    <section id="course" class="course-section py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12">Free Course: Grow Your Business Online</h2>
+            <p class="text-center text-lg mb-12">Learn how to leverage AI, SEO, and digital tools to scale your small
+                business – free for a limited time!</p>
+            <div class="lg:grid lg:grid-cols-2 lg:gap-12">
+                <div class="mb-8 lg:mb-0">
+                    <img src="http://static.photos/education/640x360/1" alt="Course Preview"
+                        class="w-full h-auto rounded-lg shadow-xl">
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">What You’ll Learn</h3>
+                    <ul class="space-y-3 mb-6">
+                        <li class="flex items-center"><i data-feather="check" class="w-4 h-4 mr-2 text-green-500"></i>
+                            How to build a it company from scratch</li>
+                        <li class="flex items-center"><i data-feather="check" class="w-4 h-4 mr-2 text-green-500"></i>
+                            Use AI chatbots to automate customer support</li>
+                        <li class="flex items-center"><i data-feather="check" class="w-4 h-4 mr-2 text-green-500"></i>
+                            Optimize SEO to rank higher on Google</li>
+                        <li class="flex items-center"><i data-feather="check" class="w-4 h-4 mr-2 text-green-500"></i>
+                            Create engaging content for social media</li>
+                        <li class="flex items-center"><i data-feather="check" class="w-4 h-4 mr-2 text-green-500"></i>
+                            Analyze data to drive 2x growth</li>
+                    </ul>
+                    <p class="mb-6">This 5-module course, led by Xavirgin’s experts, is designed for busy entrepreneurs.
+                        Sign up to get instant access and a free AI Website Checklist.</p>
+                    <form class="space-y-4">
+                        <div>
+                            <input type="email" placeholder="Enter your email"
+                                class="w-full px-4 py-3 rounded bg-gray-100 border-gray-300 focus:border-primary focus:ring-primary">
+                        </div>
+                        <button type="submit"
+                            class="w-full bg-primary text-white py-3 rounded-md font-medium hover:bg-primaryDark transition duration-300">Enroll
+                            Free – Limited Spots</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="py-20 bg-neutral">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12">How Xavirgin Gets Your Business Online Fast</h2>
+
+            <div class="grid md:grid-cols-3 gap-8">
+
+                <!-- Step 1 -->
+                <div class="text-center">
+                    <div class="bg-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="check-square" class="w-8 h-8 text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">1. Choose Your Perfect Plan</h3>
+                    <p>Select Basic, Medium, or Premium — each designed to scale with your business and budget. Start
+                        small or go full-featured with apps, AI, and automation.</p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="text-center">
+                    <div class="bg-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="edit" class="w-8 h-8 text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">2. Quick Form & Personalized Consultation</h3>
+                    <p>Fill a simple form, then schedule a <strong>free 15-minute consultation</strong> to tailor your
+                        website, AI chatbot, and automation tools to your goals.</p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="text-center">
+                    <div class="bg-white w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i data-feather="zap" class="w-8 h-8 text-primary"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">3. Launch & Generate Leads in Days</h3>
+                    <p>Your AI-powered, SEO-ready website goes live in just <strong>5 days</strong>. Automation and
+                        chatbot integration ensure you start capturing leads immediately.</p>
+                </div>
+
+            </div>
+
+            <!-- CTA -->
+            <div class="mt-12 text-center">
+                <a href="#contact"
+                    class="bg-primary hover:bg-primaryDark text-white px-8 py-3 rounded-md font-medium transition duration-300 inline-block">
+                    Start Your Online Journey Now
+                </a>
+                <p class="text-sm mt-2 text-gray-600">Hurry! Limited spots available this month.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="ai-news" class="py-20 bg-neutral">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12">Latest AI News & Blogs</h2>
+            <p class="text-center text-lg mb-12">
+                Stay updated with the latest trends, insights, and breakthroughs in Artificial Intelligence.
+            </p>
+
+            <div id="ai-news-container" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <div class="news-card-loader bg-white p-6 rounded-lg shadow-md">
+                    <div class="bg-gray-200 h-40 w-full rounded mb-4 animate-pulse"></div>
+                    <div class="bg-gray-200 h-4 w-1/3 rounded mb-2 animate-pulse"></div>
+                    <div class="bg-gray-200 h-6 w-full rounded mb-3 animate-pulse"></div>
+                    <div class="bg-gray-200 h-4 w-full rounded mb-2 animate-pulse"></div>
+                    <div class="bg-gray-200 h-4 w-3/4 rounded mb-4 animate-pulse"></div>
+                </div>
+                <div class="news-card-loader bg-white p-6 rounded-lg shadow-md hidden md:block">
+                    <div class="bg-gray-200 h-40 w-full rounded mb-4 animate-pulse"></div>
+                    <div class="bg-gray-200 h-4 w-1/3 rounded mb-2 animate-pulse"></div>
+                    <div class="bg-gray-200 h-6 w-full rounded mb-3 animate-pulse"></div>
+                    <div class="bg-gray-200 h-4 w-full rounded mb-2 animate-pulse"></div>
+                    <div class="bg-gray-200 h-4 w-3/4 rounded mb-4 animate-pulse"></div>
+                </div>
+                <div class="news-card-loader bg-white p-6 rounded-lg shadow-md hidden lg:block">
+                    <div class="bg-gray-200 h-40 w-full rounded mb-4 animate-pulse"></div>
+                    <div class="bg-gray-200 h-4 w-1/3 rounded mb-2 animate-pulse"></div>
+                    <div class="bg-gray-200 h-6 w-full rounded mb-3 animate-pulse"></div>
+                    <div class="bg-gray-200 h-4 w-full rounded mb-2 animate-pulse"></div>
+                    <div class="bg-gray-200 h-4 w-3/4 rounded mb-4 animate-pulse"></div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section py-20 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12">Ready to Transform Your Business? Let’s Talk!</h2>
+            <p class="text-center text-lg mb-12">Fill out the form or connect directly — our experts will help you get
+                online, integrate AI, and start generating leads fast.</p>
+
+            <div class="lg:grid lg:grid-cols-2 lg:gap-12">
+
+                <!-- Contact Form -->
+                <div>
+                    <form class="space-y-6" id="contact-form">
+                        <div>
+                            <label for="name" class="block mb-2 font-medium">Name</label>
+                            <input type="text" id="name" placeholder="Your Full Name"
+                                class="w-full px-4 py-3 rounded bg-gray-700 border-gray-600 focus:border-primary focus:ring-primary">
+                        </div>
+                        <div>
+                            <label for="email" class="block mb-2 font-medium">Email</label>
+                            <input type="email" id="email" placeholder="you@example.com"
+                                class="w-full px-4 py-3 rounded bg-gray-700 border-gray-600 focus:border-primary focus:ring-primary">
+                        </div>
+                        <div>
+                            <label for="phone" class="block mb-2 font-medium">Phone</label>
+                            <input type="tel" id="phone" placeholder="eg : 7356025907"
+                                class="w-full px-4 py-3 rounded bg-gray-700 border-gray-600 focus:border-primary focus:ring-primary">
+                        </div>
+                        <div>
+                            <label for="business-size" class="block mb-2 font-medium">Business Size</label>
+                            <select id="business-size"
+                                class="w-full px-4 py-3 rounded bg-gray-700 border-gray-600 focus:border-primary focus:ring-primary">
+                                <option>Just me</option>
+                                <option>2-5 people</option>
+                                <option>6-20 people</option>
+                                <option>20+ people</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="pain-point" class="block mb-2 font-medium">Your Biggest Challenge</label>
+                            <textarea id="pain-point" rows="3" placeholder="Tell us what’s holding your business back"
+                                class="w-full px-4 py-3 rounded bg-gray-700 border-gray-600 focus:border-primary focus:ring-primary"></textarea>
+                        </div>
+                        <button type="submit"
+                            class="w-full bg-primary hover:bg-primaryDark text-white py-3 rounded-md font-medium transition duration-300">
+                            Send & Get Your Free Checklist
+                        </button>
+                        <p class="text-sm text-gray-400 mt-2">We respect your privacy. No spam, just actionable advice.
+                        </p>
+                    </form>
+                </div>
+
+                <!-- Other Contact Methods & Map -->
+                <div class="mt-8 lg:mt-0 space-y-8">
+
+                    <div class="bg-gray-700 p-6 rounded-lg">
+                        <h3 class="font-bold text-xl mb-4">Other Ways to Connect</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center">
+                                <i data-feather="mail" class="w-5 h-5 mr-3"></i>
+                                <span>contact@xavirgin.com</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i data-feather="phone" class="w-5 h-5 mr-3"></i>
+                                <span>+91 73560 25907</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i data-feather="message-square" class="w-5 h-5 mr-3"></i>
+                                <a href="https://wa.me/9173560 25907" target="_blank" class="hover:text-primary">Chat on
+                                    WhatsApp</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-gray-700 p-6 rounded-lg">
+                        <h3 class="font-bold text-xl mb-4">Kochi Office</h3>
+
+                        <div class="relative w-full pb-[56.25%] overflow-hidden rounded-lg">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3555.0066625060517!2d76.38800407450918!3d10.065432371906521!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b0809c7b183ff09%3A0x58dbee82c4e864c2!2sXavirgin%20private%20limited%20company.!5e1!3m2!1sen!2sin!4v1763733030569!5m2!1sen!2sin"
+                                class="absolute top-0 left-0 w-full h-full border-0" allowfullscreen="" loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                        <p>Building 671, Kallamassery<br>Kochi, Kerala, India</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Legal Pages Section -->
+    <section id="legal" class="legal-section py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12">Legal Information</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="font-bold text-xl mb-4">Privacy Policy</h3>
+                    <p class="mb-4">We value your privacy. Our policy outlines how we collect, use, and protect your
+                        personal data, ensuring transparency and compliance with global standards like GDPR.</p>
+                    <a href="/privacy-policy.html" class="text-primary font-medium">Read More →</a>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="font-bold text-xl mb-4">Legal Notice</h3>
+                    <p class="mb-4">Important legal information about our services, intellectual property, and usage
+                        terms to keep you informed.</p>
+                    <a href="/legal-notice.html" class="text-primary font-medium">Read More →</a>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="font-bold text-xl mb-4">Terms of Service</h3>
+                    <p class="mb-4">Our terms govern your use of Xavirgin’s services, ensuring clarity on
+                        responsibilities, payments, and deliverables.</p>
+                    <a href="/terms-and-conditions.html" class="text-primary font-medium">Read More →</a>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h3 class="font-bold text-xl mb-4">Workplace Policy</h3>
+                    <p class="mb-4">Our commitment to a fair, inclusive, and ethical workplace, reflecting our values in
+                        all operations.</p>
+                    <a href="/workplace-policy.html" class="text-primary font-medium">Read More →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-5 text-white">
+        <div class="text-center">
+            <p class="text-sm font-semibold mb-3 text-black">Review us on Google</p>
+            <a href="https://share.google/yqx9G6Y68UGo4nWfM"><img src="/assets/img/info/download.png"
+                    alt="Google Business Profile QR Code"
+                    class="w-50 h-50 mx-auto rounded-lg shadow-2xl border-4 border-white/20"></a>
+            <p class="text-xs text-gray-500 mt-2">Scan & Leave a Review ⭐</p>
+        </div>
+    </section>
+    <!-- FAQ Section -->
+    <section id="faq" class="faq-section py-20 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12">Frequently Asked Questions</h2>
+            <p class="text-center text-lg mb-12">Got questions? We’ve answered the most common ones to help you start
+                confidently.</p>
+
+            <div class="space-y-4">
+
+                <!-- Website Launch -->
+                <div class="accordion">
+                    <div class="accordion-header">
+                        <h3 class="text-lg font-medium">How quickly will my website be live?</h3>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Our Basic and Medium Plans get your fully functional website live in just <strong>5
+                                days</strong>. Premium Plans, including mobile apps and advanced AI features, are ready
+                            in 10–15 days. We prioritize speed without compromising quality.</p>
+                    </div>
+                </div>
+
+                <!-- AI Chatbot -->
+                <div class="accordion">
+                    <div class="accordion-header">
+                        <h3 class="text-lg font-medium">What does AI chatbot integration include?</h3>
+                    </div>
+                    <div class="accordion-content">
+                        <p>The AI chatbot (₹8,999 one-time fee) captures leads, answers FAQs, automates customer
+                            interactions 24/7, and adapts to your brand voice. Monthly or yearly API usage is billed
+                            separately. It’s perfect for boosting engagement and reducing manual follow-ups.</p>
+                    </div>
+                </div>
+
+                <!-- Plan Upgrades -->
+                <div class="accordion">
+                    <div class="accordion-header">
+                        <h3 class="text-lg font-medium">Can I upgrade my plan later?</h3>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Yes! Start with the Basic Plan and upgrade to Medium or Premium anytime. We handle the
+                            migration smoothly, ensuring zero downtime and no data loss.</p>
+                    </div>
+                </div>
+
+                <!-- Ongoing Support -->
+                <div class="accordion">
+                    <div class="accordion-header">
+                        <h3 class="text-lg font-medium">Do you provide ongoing support?</h3>
+                    </div>
+                    <div class="accordion-content">
+                        <p>All plans include free initial consultation and setup support. Medium and Premium Plans
+                            include ongoing maintenance, with Premium offering priority support for rapid response to
+                            any issue.</p>
+                    </div>
+                </div>
+
+                <!-- SEO Optimization -->
+                <div class="accordion">
+                    <div class="accordion-header">
+                        <h3 class="text-lg font-medium">Are websites SEO-optimized?</h3>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Absolutely. All sites are fast-loading, mobile-friendly, and structured with proper meta
+                            tags. Advanced SEO options are available to boost rankings further, helping clients like
+                            Datavalley.in and Carollia.com attract more traffic.</p>
+                    </div>
+                </div>
+
+                <!-- Hosting -->
+                <div class="accordion">
+                    <div class="accordion-header">
+                        <h3 class="text-lg font-medium">What if I don’t have hosting?</h3>
+                    </div>
+                    <div class="accordion-content">
+                        <p>No worries. Basic Plans allow client-choice VPS hosting, while Medium and Premium Plans
+                            include secure VPS hosting with partners like AWS and Google Cloud, ensuring reliable
+                            performance and scalability.</p>
+                    </div>
+                </div>
+
+                <!-- Small Business Fit -->
+                <div class="accordion">
+                    <div class="accordion-header">
+                        <h3 class="text-lg font-medium">Is this suitable for my small business?</h3>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Our solutions are built for startups and SMEs with tight budgets. Starting at ₹3,999, you get
+                            a professional website that drives leads, backed by real success stories — like
+                            Gandhibhavan’s 20% outreach growth and Carollia.com’s 6-week ROI.</p>
+                    </div>
+                </div>
+
+                <!-- Automation -->
+                <div class="accordion">
+                    <div class="accordion-header">
+                        <h3 class="text-lg font-medium">Can I automate tasks and lead management?</h3>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Yes! Our automation tools streamline inquiries, emails, and lead follow-ups. Combined with AI
+                            chatbots, you save time and ensure no potential client slips through the cracks.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="mt-12 text-center">
+                <a href="#contact"
+                    class="bg-primary text-white px-8 py-3 rounded-md font-medium hover:bg-primaryDark transition duration-300 inline-block">
+                    Still Have Questions? Contact Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <img src="/assets/img/logo.png" alt="Logo" class="h-10 mb-4">
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        XAVIRGIN (OPC) PRIVATE LIMITED<br>
+                        CIN: U62090KL2025OPC098558<br>
+                        PAN: AAACX*****<br>
+                        Registered Office: 8/372, Ground Floor, Valiyaparambil, Edathala, Aluva, Ernakulam-683561,
+                        Kerala, India<br><br>
+                        Empowering Small Businesses with Affordable AI & IT Solutions Since 2025
+                    </p>
+
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="/" class="text-gray-400 hover:text-white">Home</a></li>
+                        <li><a href="/legal-notice" class="text-gray-400 hover:text-white">Legal Notice</a></li>
+                        <li><a href="/terms-and-conditions" class="text-gray-400 hover:text-white">Terms of
+                                Service</a></li>
+                        <li><a href="/privacy-policy" class="text-gray-400 hover:text-white">Privacy Policy</a>
+                        </li>
+                        <li><a href="/workplace-policy" class="text-gray-400 hover:text-white">Workplace Policy</a>
+                        </li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Resources</h4>
+                    <ul class="space-y-2">
+                        <li><a href="/#tech-stack" class="text-gray-400 hover:text-white">Tech Stack</a></li>
+                        <li><a href="/#faq" class="text-gray-400 hover:text-white">FAQ</a></li>
+                        <li><a href="/enterprenuers-course" class="text-gray-400 hover:text-white">Our Course</a></li>
+                        <li><a href="/#ai-news" class="text-gray-400 hover:text-white">News</a></li>
+                        <li><a href="/#contact" class="text-gray-400 hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Connect</h4>
+                    <div class="flex space-x-4 mb-4">
+                        <a href="https://www.linkedin.com/company/xavirgin-com" class="text-gray-400 hover:text-white">
+                            <i data-feather="linkedin" class="w-5 h-5"></i>
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=61582517040970"
+                            class="text-gray-400 hover:text-white">
+                            <i data-feather="facebook" class="w-5 h-5"></i>
+                        </a>
+                        <a href="https://www.instagram.com/xavirgin_com/" class="text-gray-400 hover:text-white">
+                            <i data-feather="instagram" class="w-5 h-5"></i>
+                        </a>
+                        <a href="https://cdn.mysitemapgenerator.com/shareapi/rss/22101557690"
+                            class="text-gray-400 hover:text-white">
+                            <i data-feather="rss" class="w-5 h-5"></i>
+                        </a>
+                        <a href="https://cdn.mysitemapgenerator.com/embed/htmlmap/0/3c7c9e0a43966628c7bc248758d77009"
+                            class="text-gray-400 hover:text-white">
+                            <i data-feather="tool" class="w-5 h-5"></i>
+                        </a>
+                    </div>
+                    <p class="text-gray-400 text-sm">Subscribe to our newsletter</p>
+                    <div class="mt-2 flex">
+                        <input type="email" placeholder="Your email" id="subscrptionInput"
+                            class="px-3 py-2 rounded-l bg-gray-800 text-white w-full">
+                        <button class="bg-primary text-white px-4 py-2 rounded-r" id="subscrptionBtn">
+                            <i data-feather="send" class="w-4 h-4"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400 text-sm">
+                <p>© 2025 Xavirgin – Empowering Small Businesses. All rights reserved.</p>
+
+            </div>
+        </div>
+    </footer>
+
+    <div id="chat-widget">
+        <!-- Chat Window -->
+        <div id="chat-container">
+            <div id="chat-header">
+                <span>Xavirgin Bot</span>
+                <button id="chat-close">&times;</button>
+            </div>
+            <div id="chat-box"></div>
+            <div id="chat-input-container">
+                <input type="text" id="user-input" placeholder="Ask me something...">
+                <button id="send-btn">Send</button>
+            </div>
+            <div id="loading">Bot is typing...</div>
+        </div>
+
+        <!-- Chat Toggle Button -->
+        <button id="chat-toggle">
+            <center><i data-feather="message-square"></i></center>
+        </button>
+    </div>
+
+    <!-- Analytics Placeholder -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-N54HD40NR3"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+
+        gtag('config', 'G-N54HD40NR3');
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="/assets/js/main.js"></script>
+    <script src="/assets/js/chat.js"></script>
+</body>
+
+</html>
